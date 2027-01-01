@@ -33,25 +33,31 @@ An independent, self-taught engineering project documenting what happens when lo
 ## Visual Showcase
 
 ### Brand & Concept-to-3D Pipeline
-![Studio Palette — Electric Lime](download.png)
-![2D Studio Concept](studio.png)
-![3D Studio Render](download%20(1).jpg)
+<p align="left">
+  <img src="download.png" width="320" alt="Studio Palette — Electric Lime" />
+  <img src="studio.png" width="320" alt="2D Studio Concept" />
+  <img src="download%20(1).jpg" width="320" alt="3D Studio Render" />
+</p>
 
 ### Multi-Angle 3D Desk Renders
-![Desk Front Close-Up](download%20(2).jpg)
-![Desk Overhead](download%20(3).jpg)
-![Desk Left Angle](download%20(4).jpg)
-![Desk Right Angle](download%20(5).jpg)
-![Desk Straight-On](download%20(6).jpg)
+<p align="left">
+  <img src="download%20(2).jpg" width="260" alt="Desk Front Close-Up" />
+  <img src="download%20(3).jpg" width="260" alt="Desk Overhead" />
+  <img src="download%20(4).jpg" width="260" alt="Desk Left Angle" />
+  <img src="download%20(5).jpg" width="260" alt="Desk Right Angle" />
+  <img src="download%20(6).jpg" width="260" alt="Desk Straight-On" />
+</p>
 
 ### Remote Board & Telemetry
-![Lynn Session Stats — Dec 17](Screenshot_20261217_185808_Chrome.jpg)
-![AI Board — 160.5 tok/s](Screenshot_20261222_014550_Chrome.jpg)
-![AI Board — 110.9 tok/s](Screenshot_20261222_015024_Chrome.jpg)
-![Hermes Chat Panel](Screenshot_20261224_160236_Chrome.jpg)
-![Board — PC Speed 126 tok/s](Screenshot_20261226_144031_Chrome.jpg)
-![Board — Human Approval Gate](Screenshot_20261226_184316_Chrome.jpg)
-![Board — Work Line & Memory](Screenshot_20261226_184322_Chrome.jpg)
-![Board — Recent Runs & Uptime](Screenshot_20261226_184337_Chrome.jpg)
-![Board — Engine & GPU Details](Screenshot_20261226_184352_Chrome.jpg)
-![Board — Services & AFK Lock](Screenshot_20261226_184418_Chrome.jpg)
+<p align="left">
+  <img src="Screenshot_20261217_185808_Chrome.jpg" width="220" alt="Lynn Session Stats — Dec 17" />
+  <img src="Screenshot_20261222_014550_Chrome.jpg" width="220" alt="AI Board — 160.5 tok/s" />
+  <img src="Screenshot_20261222_015024_Chrome.jpg" width="220" alt="AI Board — 110.9 tok/s" />
+  <img src="Screenshot_20261224_160236_Chrome.jpg" width="220" alt="Hermes Chat Panel" />
+  <img src="Screenshot_20261226_144031_Chrome.jpg" width="220" alt="Board — PC Speed 126 tok/s" />
+  <img src="Screenshot_20261226_184316_Chrome.jpg" width="220" alt="Board — Human Approval Gate" />
+  <img src="Screenshot_20261226_184322_Chrome.jpg" width="220" alt="Board — Work Line & Memory" />
+  <img src="Screenshot_20261226_184337_Chrome.jpg" width="220" alt="Board — Recent Runs & Uptime" />
+  <img src="Screenshot_20261226_184352_Chrome.jpg" width="220" alt="Board — Engine & GPU Details" />
+  <img src="Screenshot_20261226_184418_Chrome.jpg" width="220" alt="Board — Services & AFK Lock" />
+</p>
