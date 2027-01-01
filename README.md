@@ -43,3 +43,15 @@ An independent, self-taught engineering project documenting what happens when lo
 ![Desk Left Angle](download%20(4).jpg)
 ![Desk Right Angle](download%20(5).jpg)
 ![Desk Straight-On](download%20(6).jpg)
+
+### Remote Board & Telemetry
+![Lynn Session Stats — Dec 17](Screenshot_20261217_185808_Chrome.jpg)
+![AI Board — 160.5 tok/s](Screenshot_20261222_014550_Chrome.jpg)
+![AI Board — 110.9 tok/s](Screenshot_20261222_015024_Chrome.jpg)
+![Hermes Chat Panel](Screenshot_20261224_160236_Chrome.jpg)
+![Board — PC Speed 126 tok/s](Screenshot_20261226_144031_Chrome.jpg)
+![Board — Human Approval Gate](Screenshot_20261226_184316_Chrome.jpg)
+![Board — Work Line & Memory](Screenshot_20261226_184322_Chrome.jpg)
+![Board — Recent Runs & Uptime](Screenshot_20261226_184337_Chrome.jpg)
+![Board — Engine & GPU Details](Screenshot_20261226_184352_Chrome.jpg)
+![Board — Services & AFK Lock](Screenshot_20261226_184418_Chrome.jpg)
