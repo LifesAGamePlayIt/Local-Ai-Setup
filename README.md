@@ -35,22 +35,20 @@ An independent, self-taught engineering project documenting what happens when lo
 ### Brand & Concept-to-3D Pipeline
 <p align="left">
   <img src="download.png" width="320" alt="Studio Palette — Electric Lime" />
-  <img src="studio.png" width="320" alt="2D Studio Concept" />
-  <img src="download%20(1).jpg" width="320" alt="3D Studio Render" />
+  <img src="download%20(1).png" width="320" alt="3D Studio Render" />
 </p>
 
 ### Multi-Angle 3D Desk Renders
 <p align="left">
-  <img src="download%20(2).jpg" width="260" alt="Desk Front Close-Up" />
-  <img src="download%20(3).jpg" width="260" alt="Desk Overhead" />
-  <img src="download%20(4).jpg" width="260" alt="Desk Left Angle" />
-  <img src="download%20(5).jpg" width="260" alt="Desk Right Angle" />
-  <img src="download%20(6).jpg" width="260" alt="Desk Straight-On" />
+  <img src="download%20(2).png" width="260" alt="Desk Front Close-Up" />
+  <img src="download%20(3).png" width="260" alt="Desk Overhead" />
+  <img src="download%20(4).png" width="260" alt="Desk Left Angle" />
+  <img src="download%20(5).png" width="260" alt="Desk Right Angle" />
+  <img src="download%20(6).png" width="260" alt="Desk Straight-On" />
 </p>
 
 ### Remote Board & Telemetry
 <p align="left">
-  <img src="Screenshot_20261217_185808_Chrome.jpg" width="220" alt="Lynn Session Stats — Dec 17" />
   <img src="Screenshot_20261222_014550_Chrome.jpg" width="220" alt="AI Board — 160.5 tok/s" />
   <img src="Screenshot_20261222_015024_Chrome.jpg" width="220" alt="AI Board — 110.9 tok/s" />
   <img src="Screenshot_20261224_160236_Chrome.jpg" width="220" alt="Hermes Chat Panel" />
@@ -60,4 +58,7 @@ An independent, self-taught engineering project documenting what happens when lo
   <img src="Screenshot_20261226_184337_Chrome.jpg" width="220" alt="Board — Recent Runs & Uptime" />
   <img src="Screenshot_20261226_184352_Chrome.jpg" width="220" alt="Board — Engine & GPU Details" />
   <img src="Screenshot_20261226_184418_Chrome.jpg" width="220" alt="Board — Services & AFK Lock" />
+  <img src="Screenshot_20261226_184421_Chrome.jpg" width="220" alt="Board — Extra View" />
+  <img src="Screenshot_20261226_211145_Chrome.jpg" width="220" alt="Board — Session Update 1" />
+  <img src="Screenshot_20261226_211639_Chrome.jpg" width="220" alt="Board — Session Update 2" />
 </p>
